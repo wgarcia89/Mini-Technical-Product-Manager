@@ -1,0 +1,9 @@
+{
+    "dockerfile_lines": [],
+    "graphs": {
+        "analizador": "./agentes/analizador.py:grafo"
+    },
+    "env": "./.env",
+    "python_version": "3.12",
+    "dependencies": ["."]
+}

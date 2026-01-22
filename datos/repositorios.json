@@ -1,0 +1,5 @@
+{
+  "repositorios": [
+    { "repositorio": "todo-list-api", "endpoint": "api.local", "ambiente": "local" }
+  ]
+}

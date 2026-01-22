@@ -1,0 +1,100 @@
+[
+  {
+    "verbo": "GET",
+    "ruta": "/api/v1/categories(.:format)",
+    "controlador": "api/v1/categories",
+    "accion": "index",
+    "ruta_archivo": "app/controllers/api/v1/categories_controller.rb"
+  },
+  {
+    "verbo": "POST",
+    "ruta": "/api/v1/categories(.:format)",
+    "controlador": "api/v1/categories",
+    "accion": "create",
+    "ruta_archivo": "app/controllers/api/v1/categories_controller.rb"
+  },
+  {
+    "verbo": "GET",
+    "ruta": "/api/v1/categories/:id(.:format)",
+    "controlador": "api/v1/categories",
+    "accion": "show",
+    "ruta_archivo": "app/controllers/api/v1/categories_controller.rb"
+  },
+  {
+    "verbo": "PATCH",
+    "ruta": "/api/v1/categories/:id(.:format)",
+    "controlador": "api/v1/categories",
+    "accion": "update",
+    "ruta_archivo": "app/controllers/api/v1/categories_controller.rb"
+  },
+  {
+    "verbo": "PUT",
+    "ruta": "/api/v1/categories/:id(.:format)",
+    "controlador": "api/v1/categories",
+    "accion": "update",
+    "ruta_archivo": "app/controllers/api/v1/categories_controller.rb"
+  },
+  {
+    "verbo": "DELETE",
+    "ruta": "/api/v1/categories/:id(.:format)",
+    "controlador": "api/v1/categories",
+    "accion": "destroy",
+    "ruta_archivo": "app/controllers/api/v1/categories_controller.rb"
+  },
+  {
+    "verbo": "PATCH",
+    "ruta": "/api/v1/tasks/:id/complete(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "complete",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "GET",
+    "ruta": "/api/v1/tasks(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "index",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "POST",
+    "ruta": "/api/v1/tasks(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "create",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "GET",
+    "ruta": "/api/v1/tasks/:id(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "show",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "PATCH",
+    "ruta": "/api/v1/tasks/:id(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "update",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "PUT",
+    "ruta": "/api/v1/tasks/:id(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "update",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "DELETE",
+    "ruta": "/api/v1/tasks/:id(.:format)",
+    "controlador": "api/v1/tasks",
+    "accion": "destroy",
+    "ruta_archivo": "app/controllers/api/v1/tasks_controller.rb"
+  },
+  {
+    "verbo": "GET",
+    "ruta": "/up(.:format)",
+    "controlador": "rails/health",
+    "accion": "show",
+    "ruta_archivo": "app/controllers/rails/health_controller.rb"
+  }
+]

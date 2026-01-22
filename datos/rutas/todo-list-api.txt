@@ -1,0 +1,15 @@
+              Prefix Verb   URI Pattern                          Controller#Action
+   api_v1_categories GET    /api/v1/categories(.:format)         api/v1/categories#index
+                     POST   /api/v1/categories(.:format)         api/v1/categories#create
+     api_v1_category GET    /api/v1/categories/:id(.:format)     api/v1/categories#show
+                     PATCH  /api/v1/categories/:id(.:format)     api/v1/categories#update
+                     PUT    /api/v1/categories/:id(.:format)     api/v1/categories#update
+                     DELETE /api/v1/categories/:id(.:format)     api/v1/categories#destroy
+complete_api_v1_task PATCH  /api/v1/tasks/:id/complete(.:format) api/v1/tasks#complete
+        api_v1_tasks GET    /api/v1/tasks(.:format)              api/v1/tasks#index
+                     POST   /api/v1/tasks(.:format)              api/v1/tasks#create
+         api_v1_task GET    /api/v1/tasks/:id(.:format)          api/v1/tasks#show
+                     PATCH  /api/v1/tasks/:id(.:format)          api/v1/tasks#update
+                     PUT    /api/v1/tasks/:id(.:format)          api/v1/tasks#update
+                     DELETE /api/v1/tasks/:id(.:format)          api/v1/tasks#destroy
+  rails_health_check GET    /up(.:format)                        rails/health#show

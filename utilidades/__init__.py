@@ -1,0 +1,3 @@
+"""
+Scripts auxiliares y utilidades.
+"""
