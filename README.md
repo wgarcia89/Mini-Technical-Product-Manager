@@ -30,9 +30,28 @@ langgraph dev
 
 El servidor estará disponible en `http://localhost:8123`
 
+## Proyecto de ejemplo (workspace)
+
+Este repo incluye un proyecto de ejemplo generado con **Claude Code** en `mini-technical-product-manager-para-ruby/proyecto-ejemplo`.
+
+Actualmente el ejemplo está empaquetado como `.zip`:
+
+```bash
+cd mini-technical-product-manager-para-ruby/proyecto-ejemplo
+unzip -o todo-list-api.zip
+```
+
+Luego puedes configurar `WORKSPACE_PATH` para que apunte a esa carpeta (o a la carpeta que se genere al descomprimir el zip).
+
+## Datos versionados (solo ejemplo)
+
+La carpeta `mini-technical-product-manager-para-ruby/datos/` contiene **datos de ejemplo** (por ejemplo `repositorios.json` y archivos en `datos/rutas/`).
+
+Aunque estén **versionados** en el repo, su objetivo es únicamente facilitar el arranque y las demos. En un uso real, reemplázalos por tus propios datos/definiciones.
+
 ## Variables de Entorno
 
 | Variable | Descripción |
 |----------|-------------|
 | `GEMINI_API_KEY` | API key de Google Gemini |
-| `WORKSPACE_PATH` | Ruta a los proyectos de software |
+| `WORKSPACE_PATH` | Ruta a los proyectos de software (puedes usar `mini-technical-product-manager-para-ruby/proyecto-ejemplo`) |
